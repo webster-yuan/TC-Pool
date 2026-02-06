@@ -98,4 +98,4 @@ mingw32-make
 
 ## 8. Interview Guide (QA)
 This project covers extensive low-level knowledge in operating systems, concurrent programming, and memory management. To assist with learning and review, I have prepared a detailed QA document:
-- **[Interview Guide (INTERVIEW_QA.md)](./INTERVIEW_QA.md)**: Covers lock optimization, fragmentation strategies, Radix Tree applications, and more.
+- **[Interview Guide (INTERVIEW_QA.md)](mds/INTERVIEW_QA.md)**: Covers lock optimization, fragmentation strategies, Radix Tree applications, and more.
